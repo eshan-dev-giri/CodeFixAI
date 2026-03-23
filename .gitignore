@@ -1,0 +1,6 @@
+.env
+backend/.env
+frontend/.env
+node_modules/
+.venv/frontend/node_modules/.cache/default-development/1.pack
+frontend/node_modules/.cache/default-development/4.pack
